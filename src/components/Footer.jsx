@@ -2,11 +2,11 @@ import React from 'react';
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-gray-300 py-8">
+    <footer className="bg-blue-600 text-black py-8">
       <div className="max-w-6xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-3 gap-8 text-sm">
         <div>
           <h4 className="text-white font-semibold mb-2">О нас</h4>
-          <p className="text-gray-400">
+          <p className="text-black">
             Мы создаём простые и удобные React-приложения с Tailwind. Спасибо за поддержку!
           </p>
         </div>
